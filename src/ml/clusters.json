@@ -1,0 +1,100 @@
+[
+  {
+    "clusterId": 0,
+    "representatives": [
+      "<@U0B6BDWL1L6> has joined the channel",
+      "<@U02B66T3ECD> has joined the channel",
+      "<@U0B6H4JAY3W> has joined the channel",
+      "<@U0B4EPT0UCA> has joined the channel",
+      "<@U0B2VKR2V1U> has joined the channel"
+    ],
+    "slackTs": [
+      "1779884488.681339",
+      "1779483944.498409",
+      "1779884488.296279",
+      "1779089027.195209",
+      "1778484093.349209"
+    ]
+  },
+  {
+    "clusterId": 1,
+    "representatives": [
+      "<@U03DRF0CT2B> working from home today",
+      "<@U03DRF0CT2B> will be working from home today.",
+      "<@U083D8MNCHZ> will be working from home today.",
+      "<@U03DRF0CT2B> working remotely today",
+      "<@U03DRF0CT2B> working remotely today"
+    ],
+    "slackTs": [
+      "1779153383.988409",
+      "1779945259.797429",
+      "1779944795.455339",
+      "1778649374.253959",
+      "1778649779.450909"
+    ]
+  },
+  {
+    "clusterId": 2,
+    "representatives": [
+      "<@U03DRF0CT2B> <@U054GE9A81K> Not feeling well, taking sick leave today",
+      "<@U03DRF0CT2B> not feeling well taking sick leave today ",
+      "Hi <@U03DRF0CT2B> \nNot feeling well, taking a sick leave today",
+      "<@U03DRF0CT2B> not feeling well. Will be on sick leave for first half.",
+      "<@U02NJLAK6GZ> taking sick leave today , not feeling well\ncc <@U03DRF0CT2B>"
+    ],
+    "slackTs": [
+      "1779677622.701199",
+      "1779165436.979729",
+      "1779333000.495079",
+      "1778558234.759869",
+      "1779855434.350319"
+    ]
+  },
+  {
+    "clusterId": 3,
+    "representatives": [
+      "<@U03DRF0CT2B> on planned leave for today and tomorrow",
+      "<@U03DRF0CT2B> on planned leave today",
+      "<@U03DRF0CT2B> starting early today, and on planned leave in 2nd half"
+    ],
+    "slackTs": [
+      "1779947784.633449",
+      "1779422270.674689",
+      "1778554142.900389"
+    ]
+  },
+  {
+    "clusterId": 4,
+    "representatives": [
+      "<@U083D8MNCHZ> Running a little late, will reach office by 11:15",
+      "<@U083D8MNCHZ> Running a little late. Will reach office by 11.",
+      "<@U083D8MNCHZ> Running a little late. Will reach office by 10:55.",
+      "<@U083D8MNCHZ> Running a little late, will reach office by 11.",
+      "<@U02TUHXEG6N> <@U028YFQUYGN> I'm running late, will reach office by 11"
+    ],
+    "slackTs": [
+      "1779772705.567879",
+      "1778821258.071189",
+      "1780031741.299859",
+      "1778648729.161489",
+      "1778649319.732659"
+    ]
+  },
+  {
+    "clusterId": 5,
+    "representatives": [
+      "<@U03DRF0CT2B> running late, will reach by 11:20",
+      "<@U083D8MNCHZ> today will reach by 11:30",
+      "<@U083D8MNCHZ> today will reach by 11:45",
+      "<@U083D8MNCHZ> today will reach by 11:45",
+      "<@U083D8MNCHZ> Running a little late. Will reach by 10:50"
+    ],
+    "slackTs": [
+      "1779425572.215619",
+      "1778648515.616919",
+      "1779427617.339959",
+      "1779772845.711459",
+      "1779166483.455329"
+    ]
+  }
+]

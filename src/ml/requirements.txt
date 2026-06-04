@@ -1,0 +1,35 @@
+altgraph @ file:///AppleInternal/Library/BuildRoots/39d9dc1a-2111-11f0-be06-226177e5bb69/Library/Caches/com.apple.xbs/Sources/python3/altgraph-0.17.2-py2.py3-none-any.whl
+argcomplete==3.6.3
+click==8.1.8
+contourpy==1.3.0
+cycler==0.12.1
+fonttools==4.60.2
+future @ file:///AppleInternal/Library/BuildRoots/39d9dc1a-2111-11f0-be06-226177e5bb69/Library/Caches/com.apple.xbs/Sources/python3/future-0.18.2-py3-none-any.whl
+hdbscan==0.8.42
+importlib_resources==6.5.2
+joblib==1.5.3
+kiwisolver==1.4.7
+llvmlite==0.43.0
+macholib @ file:///AppleInternal/Library/BuildRoots/39d9dc1a-2111-11f0-be06-226177e5bb69/Library/Caches/com.apple.xbs/Sources/python3/macholib-1.15.2-py2.py3-none-any.whl
+matplotlib==3.9.4
+numba==0.60.0
+numpy==2.0.2
+packaging==25.0
+pandas==2.3.3
+pillow==11.3.0
+pipx==1.8.0
+platformdirs==4.4.0
+pynndescent==0.6.0
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+pytz==2026.2
+scikit-learn==1.6.1
+scipy==1.13.1
+six @ file:///AppleInternal/Library/BuildRoots/39d9dc1a-2111-11f0-be06-226177e5bb69/Library/Caches/com.apple.xbs/Sources/python3/six-1.15.0-py2.py3-none-any.whl
+threadpoolctl==3.6.0
+tomli==2.3.0
+tqdm==4.67.3
+tzdata==2026.2
+umap-learn==0.5.12
+userpath==1.9.2
+zipp==3.23.1
